@@ -1,0 +1,12 @@
+base-ar_EG.log 41 passing (192ms) 32 failing
+base-bn_BD.log 41 passing (241ms) 32 failing
+base-en_US.log 64 passing (182ms) 9 failing
+base-fa_IR.log 41 passing (203ms) 32 failing
+base-my_MM.log 41 passing (189ms) 32 failing
+base-sv_SE.log 64 passing (224ms) 9 failing
+fixed-ar_EG.log 73 passing (221ms)
+fixed-bn_BD.log 73 passing (179ms)
+fixed-en_US.log 73 passing (208ms)
+fixed-fa_IR.log 73 passing (296ms)
+fixed-my_MM.log 73 passing (154ms)
+fixed-sv_SE.log 73 passing (197ms)
